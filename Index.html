@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú CSS sin JS</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="header">
+    <h2 class="logo">MI SITIO</h2>
+
+    <!-- Checkbox oculto -->
+    <input type="checkbox" id="menu-toggle">
+
+    <!-- Botón hamburguesa -->
+    <label for="menu-toggle" class="btn-menu">
+        ☰
+    </label>
+
+    <!-- Menú lateral -->
+    <nav class="menu">
+        <label for="menu-toggle" class="btn-cerrar">✕</label>
+
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Servicios</a></li>
+            <li><a href="#">Proyectos</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="contenido">
+    <h1>Contenido principal</h1>
+    <p>Hola jose</p>
+</main>
+
+</body>
+</html>
+
+

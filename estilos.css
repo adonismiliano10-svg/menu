@@ -1,0 +1,91 @@
+/* RESET */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/* HEADER */
+.header {
+    height: 60px;
+    background: #000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 18px;
+}
+
+/* BOTÓN HAMBURGUESA */
+.btn-menu {
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* OCULTAR CHECKBOX */
+#menu-toggle {
+    display: none;
+}
+
+/* MENÚ LATERAL */
+.menu {
+    position: fixed;
+    top: 0;
+    right: -280px;
+    width: 280px;
+    height: 100vh;
+    background: #000;
+    color: #fff;
+    padding: 20px;
+    transition: right 0.35s ease;
+    z-index: 100;
+}
+
+/* MOSTRAR MENÚ */
+#menu-toggle:checked ~ .menu {
+    right: 0;
+}
+
+/* BOTÓN CERRAR */
+.btn-cerrar {
+    font-size: 26px;
+    cursor: pointer;
+    display: block;
+    text-align: right;
+    margin-bottom: 30px;
+}
+
+/* LINKS */
+.menu ul {
+    list-style: none;
+}
+
+.menu li {
+    margin-bottom: 20px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #00c3ff;
+}
+
+/* CONTENIDO */
+.contenido {
+    padding: 40px;
+}
